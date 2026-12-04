@@ -1,0 +1,17 @@
+
+@apiKey = 46e0bc98144bcb01d82f022c54e6a23f
+
+### Kathmandu Weather
+GET https://api.openweathermap.org/data/2.5/weather?q=Kathmandu&appid={{apiKey}}&units=metric
+
+### London Weather
+GET https://api.openweathermap.org/data/2.5/weather?q=London&appid={{apiKey}}&units=metric
+
+### Tokyo Weather
+GET https://api.openweathermap.org/data/2.5/weather?q=Tokyo&appid={{apiKey}}&units=metric
+
+### Dubai Weather
+GET https://api.openweathermap.org/data/2.5/weather?q=Dubai&appid={{apiKey}}&units=metric
+
+### Sydney Weather
+GET https://api.openweathermap.org/data/2.5/weather?q=Sydney&appid={{apiKey}}&units=metric
